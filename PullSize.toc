@@ -1,0 +1,11 @@
+## Interface: 120005
+## Title: PullSize
+## Notes: Real-time count of hostile enemies near you.
+## Author: Tuukka
+## Version: 1.0.0
+## SavedVariables: PullSizeDB
+
+embeds.xml
+
+PullSize.lua
+PullSize_Config.lua
